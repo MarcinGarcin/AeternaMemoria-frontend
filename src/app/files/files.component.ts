@@ -1,22 +1,24 @@
 import { Component } from '@angular/core';
 import { FileService } from './file.service';
+import { IFile } from './file.model';
+import { NgFor } from '@angular/common';
+import { FileDetailsComponent } from '../file-details/file-details.component'; 
 
 @Component({
   selector: 'app-files',
-  imports: [],
+  standalone: true,
+  imports: [NgFor,FileDetailsComponent], 
   templateUrl: './files.component.html',
-  styleUrl: './files.component.scss'
+  styleUrls: ['./files.component.scss']
 })
 export class FilesComponent {
-  files: any;
+  files: IFile[] = [];
 
-  constructor(
-    private fileSvc: FileService,
-    
-  ) {}
+  constructor(private fileSvc: FileService) {}
+
   ngOnInit() {
-    this.fileSvc.getFiles().subscribe((files) => {
-      this.files = files;
+    this.fileSvc.getFiles().subscribe({
+      next: files => { this.files = files; }
     });
   }
 }

@@ -1,4 +1,4 @@
 export enum FileType {
-  DIRECTORY = 'DIR',
-  FILE = 'FILE'
+  file = 'file',
+  directory = 'directory',
 }

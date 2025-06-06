@@ -1,9 +1,8 @@
-import { FileType } from './file-type.enum';
+import { FileType } from './file-type.enum'; // Assuming you have this enum
 
 export interface IFile {
   name: string;
-  imageName: string;
-  fileSize: number;
-  userName: string;
-  fileType: FileType;
+  size: number;      
+  user: string;      
+  type: FileType;    
 }

@@ -67,7 +67,8 @@
               "buildTarget": "AeternaMemoria-frontend:build:production"
             },
             "development": {
-              "buildTarget": "AeternaMemoria-frontend:build:development"
+              "buildTarget": "AeternaMemoria-frontend:build:development",
+              "proxyConfig": "src/proxy.conf.json"
             }
           },
           "defaultConfiguration": "development"

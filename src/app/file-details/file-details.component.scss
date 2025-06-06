@@ -1,0 +1,24 @@
+
+
+.file-details {
+    display: flex;       
+    align-items: center;  
+    gap: 20px;          
+  }
+  
+
+  .file-details > div {
+    white-space: nowrap; 
+    overflow: hidden;    
+    text-overflow: ellipsis; 
+
+  }
+  
+  .file {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 10px;
+    border-bottom: 1px solid #eee; 
+
+  }

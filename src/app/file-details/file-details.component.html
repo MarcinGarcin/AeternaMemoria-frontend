@@ -1,0 +1,18 @@
+<div class="file">
+    <div class="file-image">
+        <img src="/assets/folder.png">
+        <img *ngIf="file.type === 'directory'" src="assets/folder.png" alt="Folder Icon">
+        <img *ngIf="file.type === 'file'" src="assets/file.png" alt="file Icon">
+    </div>
+    <div class="file-details">
+        <div class="name">{{file.name}}</div>
+        <div class="size">{{file.size}}</div>        
+        <div class="userName">{{file.user}}</div>   
+        <div class="fileType">{{file.type}}</div>
+    </div>
+    <div class="interaction">
+        <div class="download">
+            <button class="dow">download</button>
+        </div>
+    </div>
+</div>

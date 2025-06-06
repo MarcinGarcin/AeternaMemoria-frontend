@@ -8,9 +8,8 @@ import { IFile } from './file.model';
 export class FileService {
 
   constructor(private http: HttpClient) { }
-  
+
     getFiles() {
       return this.http.get<IFile[]>('/api/items');
     }
 }
-
