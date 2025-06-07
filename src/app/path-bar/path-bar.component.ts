@@ -8,5 +8,6 @@ import { Component } from '@angular/core';
   styleUrl: './path-bar.component.scss'
 })
 export class PathBarComponent {
+  
 
 }

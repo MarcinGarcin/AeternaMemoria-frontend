@@ -1,11 +1,16 @@
 .container{
-    background-color: #1E201E;
-    margin: 0;
-    color: white;
-    width: 70vw;  
+    width: 60vw;  
 }
 ul{
     list-style: none;
     padding: 0px;
 }
+li{
+    background-color: #1E201E;
+    margin: 0;
+    color: white;
+    margin-bottom: 5px;
+    border-radius: 15px;
+}
+
 

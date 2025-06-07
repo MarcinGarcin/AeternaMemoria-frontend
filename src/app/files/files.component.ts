@@ -21,4 +21,8 @@ export class FilesComponent {
       next: files => { this.files = files; }
     });
   }
+
+  getFirstFile(): IFile| undefined {
+    return this.files.length > 0 ? this.files[0] : undefined;
+  }
 }

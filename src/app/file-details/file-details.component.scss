@@ -1,24 +1,36 @@
-
-
 .file-details {
-    display: flex;       
-    align-items: center;  
-    gap: 20px;          
-  }
-  
+  display: flex;
+  flex-grow: 1;               
+  gap: 20px;
+  justify-content: flex-start; 
+  align-items: center;    
+  margin-left: 20px;     
+}
 
-  .file-details > div {
-    white-space: nowrap; 
-    overflow: hidden;    
-    text-overflow: ellipsis; 
+.file-details > div {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;                
+}
 
-  }
-  
-  .file {
-    display: flex;
-    justify-content: space-between; 
-    align-items: center; 
-    padding: 10px;
-    border-bottom: 1px solid #eee; 
-
-  }
+.file {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;;
+}
+img{
+  width: 30px;
+  height: 30px;
+}
+button{
+  padding: 5px 20px;
+  background-color: orange;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px
+}
+button:hover{
+  background-color: darkorange;
+}
