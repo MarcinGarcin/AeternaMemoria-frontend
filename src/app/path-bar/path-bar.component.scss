@@ -1,5 +1,43 @@
-input{
-    width: 60vw;
-    height: 3vw;
-    background-color: gray;
+.container {
+  display: flex;
+  align-items: center;
+  background-color: orange;
+  border-radius: 20px;
+  overflow: hidden;
+  width: 60vw;
+  height: 2.5vw;
+  margin: 0 auto;
+}
+
+.user-section {
+  background-color: #ff8c00; 
+  padding: 0 1rem;
+  font-weight: bold;
+  color: black;
+  display: flex;
+  align-items: center;
+  height: 100%;
+  min-width: fit-content;
+  border-right: 4px solid black;
+}
+
+.path-input {
+  flex: 1;
+  height: 100%;
+  background-color: orange;
+  border: none;
+  outline: none;
+  padding: 0 1rem;
+  font-weight: bold;
+  color: black;
+  font-size: 1rem;
+
+  &::placeholder {
+    color: rgba(0, 0, 0, 0.6);
+    font-weight: normal;
+  }
+
+  &:focus {
+    background-color: #ffb347; 
+  }
 }

@@ -1,7 +1,7 @@
 <div class="container">
     <ul class="files">
       <li class="file" *ngFor="let file of files">
-        <file-details [file]="file"></file-details>
+        <file-details [file]="file" (directoryClick)="getFilesByPath($event)" (downloadClick)="downloadFileByPath($event)"></file-details>
       </li>
     </ul>
   </div>

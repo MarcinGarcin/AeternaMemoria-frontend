@@ -1,7 +1,17 @@
 .container {
   display: flex;
   align-items: center;
-  justify-content: center;
-  background-color: #1E201E;
+  justify-content: left;
   padding: 20px;
+  
+}
+button{
+    width: 7vw;
+    height: 2vw;
+    background-color: orange;
+    font-weight: bold;
+    color: black;
+    border-radius: 15px;
+    margin-right: 2.3vw;
+    margin-left: 0;
 }

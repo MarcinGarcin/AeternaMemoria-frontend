@@ -12,4 +12,14 @@ export class FileService {
     getFiles() {
       return this.http.get<IFile[]>('/api/items');
     }
+
+    getFilesByPath(path: string) {
+      return this.http.get<IFile[]>(`/api/items/${path}`);
+    }
+
+    downloadFileByPath(path: string) {
+      return this.http.get(`/api/download/${path}`, {responseType: 'blob' });
+    }
+
+  
 }

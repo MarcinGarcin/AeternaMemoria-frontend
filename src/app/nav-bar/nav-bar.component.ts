@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, EventEmitter, Output } from '@angular/core';
 import { PathBarComponent } from '../path-bar/path-bar.component';
 
 @Component({
@@ -9,5 +9,14 @@ import { PathBarComponent } from '../path-bar/path-bar.component';
   styleUrl: './nav-bar.component.scss'
 })
 export class NavBarComponent {
+  @Output() homeClick = new EventEmitter<void>();
+  @Output() parentClick = new EventEmitter<void>();
 
+  onHomeClick() {
+    this.homeClick.emit();
+  }
+
+  onParentClick() {
+    this.parentClick.emit();
+  }
 }

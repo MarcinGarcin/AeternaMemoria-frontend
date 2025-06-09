@@ -11,8 +11,8 @@
     </div>
     <div class="interaction">
         <div class="button">
-            <button *ngIf="file.type === 'directory'">GO</button>
-            <button *ngIf="file.type === 'file'">download</button>
+            <button *ngIf="file.type === 'directory'" (click)="onGoClick()">GO</button>
+            <button *ngIf="file.type === 'file'" (click)="onGoClick()">Download</button>
         </div>
     </div>
 </div>

@@ -1,6 +1,7 @@
-
-<nav-bar></nav-bar>
+<nav-bar 
+  (homeClick)="files.loadRootFiles()" 
+  (parentClick)="files.goToParentDirectory()">
+</nav-bar>
 <div class="files">
-    <app-files></app-files>
+    <app-files #files></app-files>
 </div>
-

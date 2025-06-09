@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+// home-page.component.ts
+import { Component, ViewChild } from '@angular/core';
 import { NavBarComponent } from '../nav-bar/nav-bar.component';
 import { FilesComponent } from '../files/files.component';
 
@@ -10,13 +11,17 @@ import { FilesComponent } from '../files/files.component';
   styleUrl: './home-page.component.scss'
 })
 export class HomePageComponent {
+  @ViewChild(FilesComponent) filesComponent!: FilesComponent;
 
   ngOnInit() {
-    console.log("HomePage loaded")
+    console.log("HomePage loaded");
   }
 
+  onHomeClick() {
+    this.filesComponent.loadRootFiles();
+  }
 
+  onParentClick() {
+    this.filesComponent.goToParentDirectory();
+  }
 }
-
-
-
